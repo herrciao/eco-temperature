@@ -1,7 +1,7 @@
 {
   "product": "shortage-radar",
   "version": 2,
-  "generated_at": "2026-11-28T13:20:20Z",
+  "generated_at": "2026-11-29T13:37:00Z",
   "trail_legend": "月頻：本期與往回第3、6筆月資料（約各差一季）。週頻(EIA)：往回第0、13、26筆週資料。日頻：最近交易日與約91天、182天前的最近觀測；若來源僅提供短期滑動表（無法滿足182天），「約2季前」改為可取得之最舊觀測（畫面上標*）。",
   "categories": [
     "energy",
@@ -633,7 +633,7 @@
         {
           "label": "約2季前",
           "date": "2026-05-29",
-          "value": 189.47940063476562,
+          "value": 189.4794158935547,
           "value_fmt": 189.479
         }
       ],
@@ -665,7 +665,7 @@
           {
             "label": "約2季前",
             "date": "2026-05-29",
-            "value": 189.47940063476562,
+            "value": 189.4794158935547,
             "value_fmt": 189.479
           }
         ]
@@ -691,14 +691,14 @@
         {
           "label": "約1季前",
           "date": "2026-08-28",
-          "value": -2.991197125257261,
+          "value": -2.991197427750436,
           "value_fmt": -2.991197
         },
         {
           "label": "約2季前",
           "date": "2026-05-29",
-          "value": -2.5657126750513237,
-          "value_fmt": -2.565713
+          "value": -2.565733862234132,
+          "value_fmt": -2.565734
         }
       ],
       "trail_mode": "daily",
@@ -723,14 +723,14 @@
           {
             "label": "約1季前",
             "date": "2026-08-28",
-            "value": -2.991197125257261,
+            "value": -2.991197427750436,
             "value_fmt": -2.991197
           },
           {
             "label": "約2季前",
             "date": "2026-05-29",
-            "value": -2.5657126750513237,
-            "value_fmt": -2.565713
+            "value": -2.565733862234132,
+            "value_fmt": -2.565734
           }
         ]
       }
@@ -870,15 +870,15 @@
       "display_zh": "COMEX 銅期貨",
       "display_en": "HG=F copper futures",
       "source": "yahoo",
-      "score": 30.3,
-      "latest": 5.517,
+      "score": 32.4,
+      "latest": 5.6005,
       "latest_date": "2026-11-27",
       "quarter_trail": [
         {
           "label": "本期",
           "date": "2026-11-27",
-          "value": 5.517000198364258,
-          "value_fmt": 5.517
+          "value": 5.600500106811523,
+          "value_fmt": 5.6005
         },
         {
           "label": "約1季前",
@@ -896,11 +896,11 @@
       "trail_mode": "daily",
       "notes": "較 IMF 月頻更即時；可分鐘級情緒。",
       "detail": {
-        "score": 30.3,
-        "z_long": -1.381,
-        "z_short": -1.611,
-        "mom_30d_approx": -16.93,
-        "latest": 5.517,
+        "score": 32.4,
+        "z_long": -1.185,
+        "z_short": -1.398,
+        "mom_30d_approx": -15.67,
+        "latest": 5.6005,
         "latest_date": "2026-11-27",
         "data_completeness": 100.0,
         "orientation": "high_is_tight",
@@ -909,8 +909,8 @@
           {
             "label": "本期",
             "date": "2026-11-27",
-            "value": 5.517000198364258,
-            "value_fmt": 5.517
+            "value": 5.600500106811523,
+            "value_fmt": 5.6005
           },
           {
             "label": "約1季前",
@@ -1446,15 +1446,15 @@
       "display_zh": "玉米期貨",
       "display_en": "Corn futures",
       "source": "yahoo",
-      "score": 47.2,
-      "latest": 446.75,
+      "score": 54.2,
+      "latest": 463.0,
       "latest_date": "2026-11-27",
       "quarter_trail": [
         {
           "label": "本期",
           "date": "2026-11-27",
-          "value": 446.75,
-          "value_fmt": 446.75
+          "value": 463.0,
+          "value_fmt": 463.0
         },
         {
           "label": "約1季前",
@@ -1472,11 +1472,11 @@
       "trail_mode": "daily",
       "notes": "",
       "detail": {
-        "score": 47.2,
-        "z_long": -0.222,
-        "z_short": -0.249,
-        "mom_30d_approx": -1.11,
-        "latest": 446.75,
+        "score": 54.2,
+        "z_long": 0.334,
+        "z_short": 0.299,
+        "mom_30d_approx": 2.49,
+        "latest": 463.0,
         "latest_date": "2026-11-27",
         "data_completeness": 100.0,
         "orientation": "high_is_tight",
@@ -1485,8 +1485,8 @@
           {
             "label": "本期",
             "date": "2026-11-27",
-            "value": 446.75,
-            "value_fmt": 446.75
+            "value": 463.0,
+            "value_fmt": 463.0
           },
           {
             "label": "約1季前",
