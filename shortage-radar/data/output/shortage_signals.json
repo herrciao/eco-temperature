@@ -1,7 +1,7 @@
 {
   "product": "shortage-radar",
   "version": 2,
-  "generated_at": "2026-12-12T19:53:27Z",
+  "generated_at": "2026-12-13T19:17:58Z",
   "trail_legend": "月頻：本期與往回第3、6筆月資料（約各差一季）。週頻(EIA)：往回第0、13、26筆週資料。日頻：最近交易日與約91天、182天前的最近觀測；若來源僅提供短期滑動表（無法滿足182天），「約2季前」改為可取得之最舊觀測（畫面上標*）。",
   "categories": [
     "energy",
@@ -633,7 +633,7 @@
         {
           "label": "約2季前",
           "date": "2026-06-12",
-          "value": 198.52587890625,
+          "value": 198.52586364746094,
           "value_fmt": 198.526
         }
       ],
@@ -665,7 +665,7 @@
           {
             "label": "約2季前",
             "date": "2026-06-12",
-            "value": 198.52587890625,
+            "value": 198.52586364746094,
             "value_fmt": 198.526
           }
         ]
@@ -691,14 +691,14 @@
         {
           "label": "約1季前",
           "date": "2026-09-11",
-          "value": 1.9750520709043373,
+          "value": 1.9750516865437717,
           "value_fmt": 1.975052
         },
         {
           "label": "約2季前",
           "date": "2026-06-12",
-          "value": 0.9869758716198884,
-          "value_fmt": 0.986976
+          "value": 0.9869748316213567,
+          "value_fmt": 0.986975
         }
       ],
       "trail_mode": "daily",
@@ -723,14 +723,14 @@
           {
             "label": "約1季前",
             "date": "2026-09-11",
-            "value": 1.9750520709043373,
+            "value": 1.9750516865437717,
             "value_fmt": 1.975052
           },
           {
             "label": "約2季前",
             "date": "2026-06-12",
-            "value": 0.9869758716198884,
-            "value_fmt": 0.986976
+            "value": 0.9869748316213567,
+            "value_fmt": 0.986975
           }
         ]
       }
@@ -870,15 +870,15 @@
       "display_zh": "COMEX 銅期貨",
       "display_en": "HG=F copper futures",
       "source": "yahoo",
-      "score": 27.2,
-      "latest": 5.389,
+      "score": 29.2,
+      "latest": 5.464,
       "latest_date": "2026-12-11",
       "quarter_trail": [
         {
           "label": "本期",
           "date": "2026-12-11",
-          "value": 5.388999938964844,
-          "value_fmt": 5.389
+          "value": 5.464000225067139,
+          "value_fmt": 5.464
         },
         {
           "label": "約1季前",
@@ -896,11 +896,11 @@
       "trail_mode": "daily",
       "notes": "較 IMF 月頻更即時；可分鐘級情緒。",
       "detail": {
-        "score": 27.2,
-        "z_long": -1.788,
-        "z_short": -1.978,
-        "mom_30d_approx": -14.11,
-        "latest": 5.389,
+        "score": 29.2,
+        "z_long": -1.605,
+        "z_short": -1.785,
+        "mom_30d_approx": -12.92,
+        "latest": 5.464,
         "latest_date": "2026-12-11",
         "data_completeness": 100.0,
         "orientation": "high_is_tight",
@@ -909,8 +909,8 @@
           {
             "label": "本期",
             "date": "2026-12-11",
-            "value": 5.388999938964844,
-            "value_fmt": 5.389
+            "value": 5.464000225067139,
+            "value_fmt": 5.464
           },
           {
             "label": "約1季前",
@@ -1318,61 +1318,15 @@
       "display_zh": "全球電池金屬 ETF (BATT)",
       "display_en": "Global X Lithium & Battery Tech BATT",
       "source": "yahoo",
-      "score": 22.4,
-      "latest": 11.1,
-      "latest_date": "2026-12-11",
-      "quarter_trail": [
-        {
-          "label": "本期",
-          "date": "2026-12-11",
-          "value": 11.100000381469727,
-          "value_fmt": 11.1
-        },
-        {
-          "label": "約1季前",
-          "date": "2026-09-11",
-          "value": 15.055999755859375,
-          "value_fmt": 15.056
-        },
-        {
-          "label": "約2季前",
-          "date": "2026-06-12",
-          "value": 16.489999771118164,
-          "value_fmt": 16.49
-        }
-      ],
-      "trail_mode": "daily",
+      "score": null,
+      "latest": null,
+      "latest_date": null,
+      "quarter_trail": null,
+      "trail_mode": null,
       "notes": "FRED 無免費鈷現貨序列；用 BATT 作電池金屬一籃子 proxy。",
       "detail": {
-        "score": 22.4,
-        "z_long": -2.413,
-        "z_short": -2.426,
-        "mom_30d_approx": -13.62,
-        "latest": 11.1,
-        "latest_date": "2026-12-11",
-        "data_completeness": 100.0,
-        "orientation": "high_is_tight",
-        "trail_mode": "daily",
-        "quarter_trail": [
-          {
-            "label": "本期",
-            "date": "2026-12-11",
-            "value": 11.100000381469727,
-            "value_fmt": 11.1
-          },
-          {
-            "label": "約1季前",
-            "date": "2026-09-11",
-            "value": 15.055999755859375,
-            "value_fmt": 15.056
-          },
-          {
-            "label": "約2季前",
-            "date": "2026-06-12",
-            "value": 16.489999771118164,
-            "value_fmt": 16.49
-          }
-        ]
+        "reason": "fetch_failed_or_empty",
+        "hint": null
       }
     },
     {
@@ -1446,15 +1400,15 @@
       "display_zh": "玉米期貨",
       "display_en": "Corn futures",
       "source": "yahoo",
-      "score": 39.3,
-      "latest": 427.25,
+      "score": 46.5,
+      "latest": 444.0,
       "latest_date": "2026-12-11",
       "quarter_trail": [
         {
           "label": "本期",
           "date": "2026-12-11",
-          "value": 427.25,
-          "value_fmt": 427.25
+          "value": 444.0,
+          "value_fmt": 444.0
         },
         {
           "label": "約1季前",
@@ -1472,11 +1426,11 @@
       "trail_mode": "daily",
       "notes": "",
       "detail": {
-        "score": 39.3,
-        "z_long": -0.902,
-        "z_short": -0.903,
-        "mom_30d_approx": -4.63,
-        "latest": 427.25,
+        "score": 46.5,
+        "z_long": -0.328,
+        "z_short": -0.34,
+        "mom_30d_approx": -0.89,
+        "latest": 444.0,
         "latest_date": "2026-12-11",
         "data_completeness": 100.0,
         "orientation": "high_is_tight",
@@ -1485,8 +1439,8 @@
           {
             "label": "本期",
             "date": "2026-12-11",
-            "value": 427.25,
-            "value_fmt": 427.25
+            "value": 444.0,
+            "value_fmt": 444.0
           },
           {
             "label": "約1季前",
