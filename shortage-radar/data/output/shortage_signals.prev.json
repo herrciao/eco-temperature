@@ -1,7 +1,7 @@
 {
   "product": "shortage-radar",
   "version": 2,
-  "generated_at": "2026-12-16T15:30:42Z",
+  "generated_at": "2026-12-17T11:06:23Z",
   "trail_legend": "月頻：本期與往回第3、6筆月資料（約各差一季）。週頻(EIA)：往回第0、13、26筆週資料。日頻：最近交易日與約91天、182天前的最近觀測；若來源僅提供短期滑動表（無法滿足182天），「約2季前」改為可取得之最舊觀測（畫面上標*）。",
   "categories": [
     "energy",
@@ -20,59 +20,59 @@
       "display_zh": "Brent 原油（現貨）",
       "display_en": "Brent crude (spot)",
       "source": "fred",
-      "score": 57.7,
-      "latest": 101.36,
-      "latest_date": "2026-12-08",
+      "score": 39.5,
+      "latest": 83.33,
+      "latest_date": "2026-12-15",
       "quarter_trail": [
         {
           "label": "本期",
-          "date": "2026-12-08",
-          "value": 101.36,
-          "value_fmt": 101.36
+          "date": "2026-12-15",
+          "value": 83.33,
+          "value_fmt": 83.33
         },
         {
           "label": "約1季前",
-          "date": "2026-09-08",
-          "value": 106.12,
-          "value_fmt": 106.12
+          "date": "2026-09-15",
+          "value": 130.8,
+          "value_fmt": 130.8
         },
         {
           "label": "約2季前",
-          "date": "2026-06-09",
-          "value": 94.15,
-          "value_fmt": 94.15
+          "date": "2026-06-16",
+          "value": 80.5,
+          "value_fmt": 80.5
         }
       ],
       "trail_mode": "daily",
       "notes": "FRED Brent 日頻；與 WTI 價差反映大西洋/中東运力與區域供需。",
       "detail": {
-        "score": 57.7,
-        "z_long": 0.338,
-        "z_short": 0.27,
-        "mom_30d_approx": 11.35,
-        "latest": 101.36,
-        "latest_date": "2026-12-08",
+        "score": 39.5,
+        "z_long": -0.583,
+        "z_short": -0.699,
+        "mom_30d_approx": -10.3,
+        "latest": 83.33,
+        "latest_date": "2026-12-15",
         "data_completeness": 100.0,
         "orientation": "high_is_tight",
         "trail_mode": "daily",
         "quarter_trail": [
           {
             "label": "本期",
-            "date": "2026-12-08",
-            "value": 101.36,
-            "value_fmt": 101.36
+            "date": "2026-12-15",
+            "value": 83.33,
+            "value_fmt": 83.33
           },
           {
             "label": "約1季前",
-            "date": "2026-09-08",
-            "value": 106.12,
-            "value_fmt": 106.12
+            "date": "2026-09-15",
+            "value": 130.8,
+            "value_fmt": 130.8
           },
           {
             "label": "約2季前",
-            "date": "2026-06-09",
-            "value": 94.15,
-            "value_fmt": 94.15
+            "date": "2026-06-16",
+            "value": 80.5,
+            "value_fmt": 80.5
           }
         ]
       }
@@ -102,59 +102,59 @@
       "display_zh": "Henry Hub 天然氣",
       "display_en": "Henry Hub natural gas",
       "source": "fred",
-      "score": 55.1,
-      "latest": 3.09,
-      "latest_date": "2026-12-08",
+      "score": 50.1,
+      "latest": 3.29,
+      "latest_date": "2026-12-15",
       "quarter_trail": [
         {
           "label": "本期",
-          "date": "2026-12-08",
-          "value": 3.09,
-          "value_fmt": 3.09
+          "date": "2026-12-15",
+          "value": 3.29,
+          "value_fmt": 3.29
         },
         {
           "label": "約1季前",
-          "date": "2026-09-08",
-          "value": 2.9,
-          "value_fmt": 2.9
+          "date": "2026-09-15",
+          "value": 2.97,
+          "value_fmt": 2.97
         },
         {
           "label": "約2季前",
-          "date": "2026-06-09",
-          "value": 3.18,
-          "value_fmt": 3.18
+          "date": "2026-06-16",
+          "value": 3.1,
+          "value_fmt": 3.1
         }
       ],
       "trail_mode": "daily",
       "notes": "美國氣價基準；亞洲 JKM 常更高——美國便宜代表液化出口套利空間。",
       "detail": {
-        "score": 55.1,
-        "z_long": -0.139,
-        "z_short": -0.12,
-        "mom_30d_approx": 18.85,
-        "latest": 3.09,
-        "latest_date": "2026-12-08",
+        "score": 50.1,
+        "z_long": -0.046,
+        "z_short": -0.036,
+        "mom_30d_approx": 0.92,
+        "latest": 3.29,
+        "latest_date": "2026-12-15",
         "data_completeness": 100.0,
         "orientation": "high_is_tight",
         "trail_mode": "daily",
         "quarter_trail": [
           {
             "label": "本期",
-            "date": "2026-12-08",
-            "value": 3.09,
-            "value_fmt": 3.09
+            "date": "2026-12-15",
+            "value": 3.29,
+            "value_fmt": 3.29
           },
           {
             "label": "約1季前",
-            "date": "2026-09-08",
-            "value": 2.9,
-            "value_fmt": 2.9
+            "date": "2026-09-15",
+            "value": 2.97,
+            "value_fmt": 2.97
           },
           {
             "label": "約2季前",
-            "date": "2026-06-09",
-            "value": 3.18,
-            "value_fmt": 3.18
+            "date": "2026-06-16",
+            "value": 3.1,
+            "value_fmt": 3.1
           }
         ]
       }
@@ -166,59 +166,59 @@
       "display_zh": "美國天然氣期貨 (NG)",
       "display_en": "NYMEX natural gas front month",
       "source": "yahoo",
-      "score": 68.5,
-      "latest": 3.915,
-      "latest_date": "2026-12-16",
+      "score": 68.1,
+      "latest": 3.903,
+      "latest_date": "2026-12-17",
       "quarter_trail": [
         {
           "label": "本期",
-          "date": "2026-12-16",
-          "value": 3.9149999618530273,
-          "value_fmt": 3.915
+          "date": "2026-12-17",
+          "value": 3.9030001163482666,
+          "value_fmt": 3.903
         },
         {
           "label": "約1季前",
-          "date": "2026-09-16",
-          "value": 2.8910000324249268,
-          "value_fmt": 2.891
+          "date": "2026-09-17",
+          "value": 2.9010000228881836,
+          "value_fmt": 2.901
         },
         {
           "label": "約2季前",
-          "date": "2026-06-17",
-          "value": 3.1449999809265137,
-          "value_fmt": 3.145
+          "date": "2026-06-18",
+          "value": 3.2330000400543213,
+          "value_fmt": 3.233
         }
       ],
       "trail_mode": "daily",
       "notes": "Yahoo NG=F；對沖/投機較多，現貨用 Henry Hub 交叉驗證。",
       "detail": {
-        "score": 68.5,
-        "z_long": 1.237,
-        "z_short": 1.364,
-        "mom_30d_approx": 25.4,
-        "latest": 3.915,
-        "latest_date": "2026-12-16",
+        "score": 68.1,
+        "z_long": 1.217,
+        "z_short": 1.338,
+        "mom_30d_approx": 21.66,
+        "latest": 3.903,
+        "latest_date": "2026-12-17",
         "data_completeness": 100.0,
         "orientation": "high_is_tight",
         "trail_mode": "daily",
         "quarter_trail": [
           {
             "label": "本期",
-            "date": "2026-12-16",
-            "value": 3.9149999618530273,
-            "value_fmt": 3.915
+            "date": "2026-12-17",
+            "value": 3.9030001163482666,
+            "value_fmt": 3.903
           },
           {
             "label": "約1季前",
-            "date": "2026-09-16",
-            "value": 2.8910000324249268,
-            "value_fmt": 2.891
+            "date": "2026-09-17",
+            "value": 2.9010000228881836,
+            "value_fmt": 2.901
           },
           {
             "label": "約2季前",
-            "date": "2026-06-17",
-            "value": 3.1449999809265137,
-            "value_fmt": 3.145
+            "date": "2026-06-18",
+            "value": 3.2330000400543213,
+            "value_fmt": 3.233
           }
         ]
       }
@@ -230,59 +230,59 @@
       "display_zh": "WTI 原油（現貨）",
       "display_en": "WTI crude (spot proxy)",
       "source": "fred",
-      "score": 44.2,
-      "latest": 84.21,
-      "latest_date": "2026-12-08",
+      "score": 39.0,
+      "latest": 77.73,
+      "latest_date": "2026-12-15",
       "quarter_trail": [
         {
           "label": "本期",
-          "date": "2026-12-08",
-          "value": 84.21,
-          "value_fmt": 84.21
+          "date": "2026-12-15",
+          "value": 77.73,
+          "value_fmt": 77.73
         },
         {
           "label": "約1季前",
-          "date": "2026-09-08",
-          "value": 94.21,
-          "value_fmt": 94.21
+          "date": "2026-09-15",
+          "value": 107.02,
+          "value_fmt": 107.02
         },
         {
           "label": "約2季前",
-          "date": "2026-06-09",
-          "value": 91.9,
-          "value_fmt": 91.9
+          "date": "2026-06-16",
+          "value": 79.8,
+          "value_fmt": 79.8
         }
       ],
       "trail_mode": "daily",
       "notes": "FRED WTI Cushing; 日頻。價格上行常反映供應緊張或地緣風險。",
       "detail": {
-        "score": 44.2,
-        "z_long": -0.06,
-        "z_short": -0.156,
-        "mom_30d_approx": -10.77,
-        "latest": 84.21,
-        "latest_date": "2026-12-08",
+        "score": 39.0,
+        "z_long": -0.507,
+        "z_short": -0.639,
+        "mom_30d_approx": -15.47,
+        "latest": 77.73,
+        "latest_date": "2026-12-15",
         "data_completeness": 100.0,
         "orientation": "high_is_tight",
         "trail_mode": "daily",
         "quarter_trail": [
           {
             "label": "本期",
-            "date": "2026-12-08",
-            "value": 84.21,
-            "value_fmt": 84.21
+            "date": "2026-12-15",
+            "value": 77.73,
+            "value_fmt": 77.73
           },
           {
             "label": "約1季前",
-            "date": "2026-09-08",
-            "value": 94.21,
-            "value_fmt": 94.21
+            "date": "2026-09-15",
+            "value": 107.02,
+            "value_fmt": 107.02
           },
           {
             "label": "約2季前",
-            "date": "2026-06-09",
-            "value": 91.9,
-            "value_fmt": 91.9
+            "date": "2026-06-16",
+            "value": 79.8,
+            "value_fmt": 79.8
           }
         ]
       }
@@ -294,59 +294,59 @@
       "display_zh": "WTI–Brent 價差",
       "display_en": "WTI minus Brent spread",
       "source": "computed",
-      "score": 47.9,
-      "latest": -17.15,
-      "latest_date": "2026-12-08",
+      "score": 61.5,
+      "latest": -5.6,
+      "latest_date": "2026-12-15",
       "quarter_trail": [
         {
           "label": "本期",
-          "date": "2026-12-08",
-          "value": -17.150000000000006,
-          "value_fmt": -17.15
+          "date": "2026-12-15",
+          "value": -5.599999999999994,
+          "value_fmt": -5.6
         },
         {
           "label": "約1季前",
-          "date": "2026-09-08",
-          "value": -11.91000000000001,
-          "value_fmt": -11.91
+          "date": "2026-09-15",
+          "value": -23.780000000000015,
+          "value_fmt": -23.78
         },
         {
           "label": "約2季前",
-          "date": "2026-06-09",
-          "value": -2.25,
-          "value_fmt": -2.25
+          "date": "2026-06-16",
+          "value": -0.7000000000000028,
+          "value_fmt": -0.7
         }
       ],
       "trail_mode": "daily",
       "notes": "區域割裂指標；絕對值擴大時中游/物流瓶頸或品質/关税因素。",
       "detail": {
-        "score": 47.9,
-        "z_long": -1.006,
-        "z_short": -0.96,
-        "mom_30d_approx": 395.66,
-        "latest": -17.15,
-        "latest_date": "2026-12-08",
+        "score": 61.5,
+        "z_long": 0.492,
+        "z_short": 0.516,
+        "mom_30d_approx": 74.45,
+        "latest": -5.6,
+        "latest_date": "2026-12-15",
         "data_completeness": 100.0,
         "orientation": "high_is_tight",
         "trail_mode": "daily",
         "quarter_trail": [
           {
             "label": "本期",
-            "date": "2026-12-08",
-            "value": -17.150000000000006,
-            "value_fmt": -17.15
+            "date": "2026-12-15",
+            "value": -5.599999999999994,
+            "value_fmt": -5.6
           },
           {
             "label": "約1季前",
-            "date": "2026-09-08",
-            "value": -11.91000000000001,
-            "value_fmt": -11.91
+            "date": "2026-09-15",
+            "value": -23.780000000000015,
+            "value_fmt": -23.78
           },
           {
             "label": "約2季前",
-            "date": "2026-06-09",
-            "value": -2.25,
-            "value_fmt": -2.25
+            "date": "2026-06-16",
+            "value": -0.7000000000000028,
+            "value_fmt": -0.7
           }
         ]
       }
@@ -358,15 +358,15 @@
       "display_zh": "Constellation Energy (CEG)",
       "display_en": "Constellation Energy",
       "source": "yahoo",
-      "score": 33.2,
-      "latest": 246.520004,
+      "score": 35.8,
+      "latest": 252.0,
       "latest_date": "2026-12-16",
       "quarter_trail": [
         {
           "label": "本期",
           "date": "2026-12-16",
-          "value": 246.52000427246094,
-          "value_fmt": 246.52
+          "value": 252.0,
+          "value_fmt": 252.0
         },
         {
           "label": "約1季前",
@@ -384,11 +384,11 @@
       "trail_mode": "daily",
       "notes": "美最大核電業者，MSFT 三哩島重啟 20 年 PPA；AI 24/7 baseload 直接受惠。",
       "detail": {
-        "score": 33.2,
-        "z_long": -1.175,
-        "z_short": -1.247,
-        "mom_30d_approx": -11.27,
-        "latest": 246.520004,
+        "score": 35.8,
+        "z_long": -0.991,
+        "z_short": -1.028,
+        "mom_30d_approx": -9.29,
+        "latest": 252.0,
         "latest_date": "2026-12-16",
         "data_completeness": 100.0,
         "orientation": "high_is_tight",
@@ -397,8 +397,8 @@
           {
             "label": "本期",
             "date": "2026-12-16",
-            "value": 246.52000427246094,
-            "value_fmt": 246.52
+            "value": 252.0,
+            "value_fmt": 252.0
           },
           {
             "label": "約1季前",
@@ -422,61 +422,15 @@
       "display_zh": "GE Vernova (GEV)",
       "display_en": "GE Vernova",
       "source": "yahoo",
-      "score": 37.4,
-      "latest": 754.5,
-      "latest_date": "2026-12-16",
-      "quarter_trail": [
-        {
-          "label": "本期",
-          "date": "2026-12-16",
-          "value": 754.5,
-          "value_fmt": 754.5
-        },
-        {
-          "label": "約1季前",
-          "date": "2026-09-16",
-          "value": 924.5491333007812,
-          "value_fmt": 924.549
-        },
-        {
-          "label": "約2季前",
-          "date": "2026-06-17",
-          "value": 1048.2467041015625,
-          "value_fmt": 1048.247
-        }
-      ],
-      "trail_mode": "daily",
+      "score": null,
+      "latest": null,
+      "latest_date": null,
+      "quarter_trail": null,
+      "trail_mode": null,
       "notes": "氣渦輪製造龍頭，訂單能見度至 2028+；AI 數據中心新增容量的 capex 端代表。",
       "detail": {
-        "score": 37.4,
-        "z_long": -1.053,
-        "z_short": -1.213,
-        "mom_30d_approx": -1.19,
-        "latest": 754.5,
-        "latest_date": "2026-12-16",
-        "data_completeness": 100.0,
-        "orientation": "high_is_tight",
-        "trail_mode": "daily",
-        "quarter_trail": [
-          {
-            "label": "本期",
-            "date": "2026-12-16",
-            "value": 754.5,
-            "value_fmt": 754.5
-          },
-          {
-            "label": "約1季前",
-            "date": "2026-09-16",
-            "value": 924.5491333007812,
-            "value_fmt": 924.549
-          },
-          {
-            "label": "約2季前",
-            "date": "2026-06-17",
-            "value": 1048.2467041015625,
-            "value_fmt": 1048.247
-          }
-        ]
+        "reason": "fetch_failed_or_empty",
+        "hint": null
       }
     },
     {
@@ -486,15 +440,15 @@
       "display_zh": "Smart Grid Infra ETF (GRID)",
       "display_en": "First Trust NASDAQ Smart Grid Infra ETF",
       "source": "yahoo",
-      "score": 29.4,
-      "latest": 150.824997,
+      "score": 31.2,
+      "latest": 152.460007,
       "latest_date": "2026-12-16",
       "quarter_trail": [
         {
           "label": "本期",
           "date": "2026-12-16",
-          "value": 150.8249969482422,
-          "value_fmt": 150.825
+          "value": 152.4600067138672,
+          "value_fmt": 152.46
         },
         {
           "label": "約1季前",
@@ -505,18 +459,18 @@
         {
           "label": "約2季前",
           "date": "2026-06-17",
-          "value": 189.5415802001953,
+          "value": 189.54159545898438,
           "value_fmt": 189.542
         }
       ],
       "trail_mode": "daily",
       "notes": "變壓器、開關、輸配電升級一籃子 ETF；北美電網 capex 需求的廣基代理。",
       "detail": {
-        "score": 29.4,
-        "z_long": -1.715,
-        "z_short": -1.879,
-        "mom_30d_approx": -3.22,
-        "latest": 150.824997,
+        "score": 31.2,
+        "z_long": -1.591,
+        "z_short": -1.749,
+        "mom_30d_approx": -2.17,
+        "latest": 152.460007,
         "latest_date": "2026-12-16",
         "data_completeness": 100.0,
         "orientation": "high_is_tight",
@@ -525,8 +479,8 @@
           {
             "label": "本期",
             "date": "2026-12-16",
-            "value": 150.8249969482422,
-            "value_fmt": 150.825
+            "value": 152.4600067138672,
+            "value_fmt": 152.46
           },
           {
             "label": "約1季前",
@@ -537,7 +491,7 @@
           {
             "label": "約2季前",
             "date": "2026-06-17",
-            "value": 189.5415802001953,
+            "value": 189.54159545898438,
             "value_fmt": 189.542
           }
         ]
@@ -550,15 +504,15 @@
       "display_zh": "Vistra Corp (VST)",
       "display_en": "Vistra Corp",
       "source": "yahoo",
-      "score": 32.5,
-      "latest": 129.679993,
+      "score": 33.2,
+      "latest": 130.270004,
       "latest_date": "2026-12-16",
       "quarter_trail": [
         {
           "label": "本期",
           "date": "2026-12-16",
-          "value": 129.67999267578125,
-          "value_fmt": 129.68
+          "value": 130.27000427246094,
+          "value_fmt": 130.27
         },
         {
           "label": "約1季前",
@@ -576,11 +530,11 @@
       "trail_mode": "daily",
       "notes": "核電 + 氣電混合 IPP；多家 hyperscaler 資料中心長約；AI 電力需求受惠。",
       "detail": {
-        "score": 32.5,
-        "z_long": -1.642,
-        "z_short": -1.594,
-        "mom_30d_approx": -0.37,
-        "latest": 129.679993,
+        "score": 33.2,
+        "z_long": -1.596,
+        "z_short": -1.549,
+        "mom_30d_approx": 0.08,
+        "latest": 130.270004,
         "latest_date": "2026-12-16",
         "data_completeness": 100.0,
         "orientation": "high_is_tight",
@@ -589,8 +543,8 @@
           {
             "label": "本期",
             "date": "2026-12-16",
-            "value": 129.67999267578125,
-            "value_fmt": 129.68
+            "value": 130.27000427246094,
+            "value_fmt": 130.27
           },
           {
             "label": "約1季前",
@@ -614,15 +568,15 @@
       "display_zh": "費城半導體 ETF (SOXX)",
       "display_en": "SOXX ETF",
       "source": "yahoo",
-      "score": 42.0,
-      "latest": 134.669998,
+      "score": 43.3,
+      "latest": 136.839996,
       "latest_date": "2026-12-16",
       "quarter_trail": [
         {
           "label": "本期",
           "date": "2026-12-16",
-          "value": 134.6699981689453,
-          "value_fmt": 134.67
+          "value": 136.83999633789062,
+          "value_fmt": 136.84
         },
         {
           "label": "約1季前",
@@ -640,11 +594,11 @@
       "trail_mode": "daily",
       "notes": "板塊風險情緒；上行未必等於缺貨，需跟產能/庫存新聞交叉驗證。",
       "detail": {
-        "score": 42.0,
-        "z_long": -0.522,
-        "z_short": -0.627,
-        "mom_30d_approx": -4.49,
-        "latest": 134.669998,
+        "score": 43.3,
+        "z_long": -0.455,
+        "z_short": -0.558,
+        "mom_30d_approx": -2.95,
+        "latest": 136.839996,
         "latest_date": "2026-12-16",
         "data_completeness": 100.0,
         "orientation": "high_is_tight",
@@ -653,8 +607,8 @@
           {
             "label": "本期",
             "date": "2026-12-16",
-            "value": 134.6699981689453,
-            "value_fmt": 134.67
+            "value": 136.83999633789062,
+            "value_fmt": 136.84
           },
           {
             "label": "約1季前",
@@ -678,37 +632,37 @@
       "display_zh": "台積電 ADR–台股溢價 (normalized %)",
       "display_en": "TSM ADR vs 2330.TW normalized spread",
       "source": "computed",
-      "score": 47.4,
-      "latest": -4.734028,
+      "score": 42.6,
+      "latest": -4.191666,
       "latest_date": "2026-12-16",
       "quarter_trail": [
         {
           "label": "本期",
           "date": "2026-12-16",
-          "value": -4.7340277573498675,
-          "value_fmt": -4.734028
+          "value": -4.191666408670236,
+          "value_fmt": -4.191666
         },
         {
           "label": "約1季前",
           "date": "2026-09-16",
-          "value": -0.2560708873917017,
-          "value_fmt": -0.256071
+          "value": -0.25607209987404955,
+          "value_fmt": -0.256072
         },
         {
           "label": "約2季前",
           "date": "2026-06-17",
-          "value": -0.19038679974689998,
-          "value_fmt": -0.190387
+          "value": -0.19038643294482238,
+          "value_fmt": -0.190386
         }
       ],
       "trail_mode": "daily",
       "notes": "同公司兩市場價差 proxy（未含 ADR 換股比/匯率）；需四視角 triangulate。",
       "detail": {
-        "score": 47.4,
-        "z_long": -0.723,
-        "z_short": -0.684,
-        "mom_30d_approx": 7.9,
-        "latest": -4.734028,
+        "score": 42.6,
+        "z_long": -0.567,
+        "z_short": -0.529,
+        "mom_30d_approx": -4.46,
+        "latest": -4.191666,
         "latest_date": "2026-12-16",
         "data_completeness": 100.0,
         "orientation": "high_is_tight",
@@ -717,20 +671,20 @@
           {
             "label": "本期",
             "date": "2026-12-16",
-            "value": -4.7340277573498675,
-            "value_fmt": -4.734028
+            "value": -4.191666408670236,
+            "value_fmt": -4.191666
           },
           {
             "label": "約1季前",
             "date": "2026-09-16",
-            "value": -0.2560708873917017,
-            "value_fmt": -0.256071
+            "value": -0.25607209987404955,
+            "value_fmt": -0.256072
           },
           {
             "label": "約2季前",
             "date": "2026-06-17",
-            "value": -0.19038679974689998,
-            "value_fmt": -0.190387
+            "value": -0.19038643294482238,
+            "value_fmt": -0.190386
           }
         ]
       }
@@ -870,59 +824,59 @@
       "display_zh": "COMEX 銅期貨",
       "display_en": "HG=F copper futures",
       "source": "yahoo",
-      "score": 26.6,
-      "latest": 5.319,
-      "latest_date": "2026-12-16",
+      "score": 30.6,
+      "latest": 5.455,
+      "latest_date": "2026-12-17",
       "quarter_trail": [
         {
           "label": "本期",
-          "date": "2026-12-16",
-          "value": 5.318999767303467,
-          "value_fmt": 5.319
+          "date": "2026-12-17",
+          "value": 5.454999923706055,
+          "value_fmt": 5.455
         },
         {
           "label": "約1季前",
-          "date": "2026-09-16",
-          "value": 6.43149995803833,
-          "value_fmt": 6.4315
+          "date": "2026-09-17",
+          "value": 6.58650016784668,
+          "value_fmt": 6.5865
         },
         {
           "label": "約2季前",
-          "date": "2026-06-17",
-          "value": 6.481500148773193,
-          "value_fmt": 6.4815
+          "date": "2026-06-18",
+          "value": 6.374499797821045,
+          "value_fmt": 6.3745
         }
       ],
       "trail_mode": "daily",
       "notes": "較 IMF 月頻更即時；可分鐘級情緒。",
       "detail": {
-        "score": 26.6,
-        "z_long": -1.95,
-        "z_short": -2.101,
-        "mom_30d_approx": -11.31,
-        "latest": 5.319,
-        "latest_date": "2026-12-16",
+        "score": 30.6,
+        "z_long": -1.617,
+        "z_short": -1.732,
+        "mom_30d_approx": -8.72,
+        "latest": 5.455,
+        "latest_date": "2026-12-17",
         "data_completeness": 100.0,
         "orientation": "high_is_tight",
         "trail_mode": "daily",
         "quarter_trail": [
           {
             "label": "本期",
-            "date": "2026-12-16",
-            "value": 5.318999767303467,
-            "value_fmt": 5.319
+            "date": "2026-12-17",
+            "value": 5.454999923706055,
+            "value_fmt": 5.455
           },
           {
             "label": "約1季前",
-            "date": "2026-09-16",
-            "value": 6.43149995803833,
-            "value_fmt": 6.4315
+            "date": "2026-09-17",
+            "value": 6.58650016784668,
+            "value_fmt": 6.5865
           },
           {
             "label": "約2季前",
-            "date": "2026-06-17",
-            "value": 6.481500148773193,
-            "value_fmt": 6.4815
+            "date": "2026-06-18",
+            "value": 6.374499797821045,
+            "value_fmt": 6.3745
           }
         ]
       }
@@ -998,59 +952,59 @@
       "display_zh": "LME 銅倉庫庫存（Westmetall 表）",
       "display_en": "LME copper warehouse stocks (Westmetall mirror, tonnes)",
       "source": "westmetall_lme",
-      "score": 42.4,
-      "latest": 338250.0,
-      "latest_date": "2026-12-15",
+      "score": 41.5,
+      "latest": 341700.0,
+      "latest_date": "2026-12-16",
       "quarter_trail": [
         {
           "label": "本期",
-          "date": "2026-12-15",
-          "value": 338250.0,
-          "value_fmt": 338250.0
+          "date": "2026-12-16",
+          "value": 341700.0,
+          "value_fmt": 341700.0
         },
         {
           "label": "約1季前",
-          "date": "2026-09-15",
-          "value": 249225.0,
-          "value_fmt": 249225.0
+          "date": "2026-09-16",
+          "value": 254150.0,
+          "value_fmt": 254150.0
         },
         {
           "label": "約2季前",
-          "date": "2026-06-16",
-          "value": 357000.0,
-          "value_fmt": 357000.0
+          "date": "2026-06-17",
+          "value": 357525.0,
+          "value_fmt": 357525.0
         }
       ],
       "trail_mode": "daily",
       "notes": "來源為 westmetall.com 匯總表（非 LME 官方 API）；庫存下降 → 偏緊。",
       "detail": {
-        "score": 42.4,
-        "z_long": 0.643,
-        "z_short": 0.63,
-        "mom_30d_approx": 3.29,
-        "latest": 338250.0,
-        "latest_date": "2026-12-15",
+        "score": 41.5,
+        "z_long": 0.687,
+        "z_short": 0.671,
+        "mom_30d_approx": 4.3,
+        "latest": 341700.0,
+        "latest_date": "2026-12-16",
         "data_completeness": 100.0,
         "orientation": "low_is_tight",
         "trail_mode": "daily",
         "quarter_trail": [
           {
             "label": "本期",
-            "date": "2026-12-15",
-            "value": 338250.0,
-            "value_fmt": 338250.0
+            "date": "2026-12-16",
+            "value": 341700.0,
+            "value_fmt": 341700.0
           },
           {
             "label": "約1季前",
-            "date": "2026-09-15",
-            "value": 249225.0,
-            "value_fmt": 249225.0
+            "date": "2026-09-16",
+            "value": 254150.0,
+            "value_fmt": 254150.0
           },
           {
             "label": "約2季前",
-            "date": "2026-06-16",
-            "value": 357000.0,
-            "value_fmt": 357000.0
+            "date": "2026-06-17",
+            "value": 357525.0,
+            "value_fmt": 357525.0
           }
         ]
       }
@@ -1254,15 +1208,15 @@
       "display_zh": "雅寶 ALB（鋰/化工股價 proxy）",
       "display_en": "Albemarle (lithium equity proxy)",
       "source": "yahoo",
-      "score": 29.3,
-      "latest": 78.665001,
+      "score": 29.0,
+      "latest": 78.25,
       "latest_date": "2026-12-16",
       "quarter_trail": [
         {
           "label": "本期",
           "date": "2026-12-16",
-          "value": 78.66500091552734,
-          "value_fmt": 78.665001
+          "value": 78.25,
+          "value_fmt": 78.25
         },
         {
           "label": "約1季前",
@@ -1280,11 +1234,11 @@
       "trail_mode": "daily",
       "notes": "非現貨鋰價；免費權宜。真實鋰價需 SMM 等（可後續爬蟲）。",
       "detail": {
-        "score": 29.3,
-        "z_long": -1.767,
-        "z_short": -1.725,
-        "mom_30d_approx": -10.77,
-        "latest": 78.665001,
+        "score": 29.0,
+        "z_long": -1.779,
+        "z_short": -1.736,
+        "mom_30d_approx": -11.24,
+        "latest": 78.25,
         "latest_date": "2026-12-16",
         "data_completeness": 100.0,
         "orientation": "high_is_tight",
@@ -1293,8 +1247,8 @@
           {
             "label": "本期",
             "date": "2026-12-16",
-            "value": 78.66500091552734,
-            "value_fmt": 78.665001
+            "value": 78.25,
+            "value_fmt": 78.25
           },
           {
             "label": "約1季前",
@@ -1318,15 +1272,15 @@
       "display_zh": "全球電池金屬 ETF (BATT)",
       "display_en": "Global X Lithium & Battery Tech BATT",
       "source": "yahoo",
-      "score": 25.0,
-      "latest": 11.02,
+      "score": 26.0,
+      "latest": 11.13,
       "latest_date": "2026-12-16",
       "quarter_trail": [
         {
           "label": "本期",
           "date": "2026-12-16",
-          "value": 11.020000457763672,
-          "value_fmt": 11.02
+          "value": 11.130000114440918,
+          "value_fmt": 11.13
         },
         {
           "label": "約1季前",
@@ -1344,11 +1298,11 @@
       "trail_mode": "daily",
       "notes": "FRED 無免費鈷現貨序列；用 BATT 作電池金屬一籃子 proxy。",
       "detail": {
-        "score": 25.0,
-        "z_long": -2.37,
-        "z_short": -2.37,
-        "mom_30d_approx": -6.77,
-        "latest": 11.02,
+        "score": 26.0,
+        "z_long": -2.303,
+        "z_short": -2.304,
+        "mom_30d_approx": -5.84,
+        "latest": 11.13,
         "latest_date": "2026-12-16",
         "data_completeness": 100.0,
         "orientation": "high_is_tight",
@@ -1357,8 +1311,8 @@
           {
             "label": "本期",
             "date": "2026-12-16",
-            "value": 11.020000457763672,
-            "value_fmt": 11.02
+            "value": 11.130000114440918,
+            "value_fmt": 11.13
           },
           {
             "label": "約1季前",
@@ -1382,15 +1336,15 @@
       "display_zh": "SQM（鋰 proxy）",
       "display_en": "SQM equity proxy",
       "source": "yahoo",
-      "score": 29.6,
-      "latest": 49.139999,
+      "score": 27.7,
+      "latest": 48.07,
       "latest_date": "2026-12-16",
       "quarter_trail": [
         {
           "label": "本期",
           "date": "2026-12-16",
-          "value": 49.13999938964844,
-          "value_fmt": 49.139999
+          "value": 48.06999969482422,
+          "value_fmt": 48.07
         },
         {
           "label": "約1季前",
@@ -1408,11 +1362,11 @@
       "trail_mode": "daily",
       "notes": "",
       "detail": {
-        "score": 29.6,
-        "z_long": -2.023,
-        "z_short": -2.0,
-        "mom_30d_approx": -3.89,
-        "latest": 49.139999,
+        "score": 27.7,
+        "z_long": -2.121,
+        "z_short": -2.096,
+        "mom_30d_approx": -5.98,
+        "latest": 48.07,
         "latest_date": "2026-12-16",
         "data_completeness": 100.0,
         "orientation": "high_is_tight",
@@ -1421,8 +1375,8 @@
           {
             "label": "本期",
             "date": "2026-12-16",
-            "value": 49.13999938964844,
-            "value_fmt": 49.139999
+            "value": 48.06999969482422,
+            "value_fmt": 48.07
           },
           {
             "label": "約1季前",
@@ -1446,59 +1400,59 @@
       "display_zh": "玉米期貨",
       "display_en": "Corn futures",
       "source": "yahoo",
-      "score": 46.1,
-      "latest": 443.25,
-      "latest_date": "2026-12-16",
+      "score": 44.9,
+      "latest": 440.0,
+      "latest_date": "2026-12-17",
       "quarter_trail": [
         {
           "label": "本期",
-          "date": "2026-12-16",
-          "value": 443.25,
-          "value_fmt": 443.25
+          "date": "2026-12-17",
+          "value": 440.0,
+          "value_fmt": 440.0
         },
         {
           "label": "約1季前",
-          "date": "2026-09-16",
-          "value": 534.25,
-          "value_fmt": 534.25
+          "date": "2026-09-17",
+          "value": 530.5,
+          "value_fmt": 530.5
         },
         {
           "label": "約2季前",
-          "date": "2026-06-17",
-          "value": 421.0,
-          "value_fmt": 421.0
+          "date": "2026-06-18",
+          "value": 417.5,
+          "value_fmt": 417.5
         }
       ],
       "trail_mode": "daily",
       "notes": "",
       "detail": {
-        "score": 46.1,
-        "z_long": -0.351,
-        "z_short": -0.361,
-        "mom_30d_approx": -1.23,
-        "latest": 443.25,
-        "latest_date": "2026-12-16",
+        "score": 44.9,
+        "z_long": -0.463,
+        "z_short": -0.469,
+        "mom_30d_approx": -1.51,
+        "latest": 440.0,
+        "latest_date": "2026-12-17",
         "data_completeness": 100.0,
         "orientation": "high_is_tight",
         "trail_mode": "daily",
         "quarter_trail": [
           {
             "label": "本期",
-            "date": "2026-12-16",
-            "value": 443.25,
-            "value_fmt": 443.25
+            "date": "2026-12-17",
+            "value": 440.0,
+            "value_fmt": 440.0
           },
           {
             "label": "約1季前",
-            "date": "2026-09-16",
-            "value": 534.25,
-            "value_fmt": 534.25
+            "date": "2026-09-17",
+            "value": 530.5,
+            "value_fmt": 530.5
           },
           {
             "label": "約2季前",
-            "date": "2026-06-17",
-            "value": 421.0,
-            "value_fmt": 421.0
+            "date": "2026-06-18",
+            "value": 417.5,
+            "value_fmt": 417.5
           }
         ]
       }
@@ -1638,59 +1592,59 @@
       "display_zh": "黃豆期貨",
       "display_en": "Soybean futures",
       "source": "yahoo",
-      "score": 59.5,
-      "latest": 1252.75,
-      "latest_date": "2026-12-16",
+      "score": 58.8,
+      "latest": 1247.75,
+      "latest_date": "2026-12-17",
       "quarter_trail": [
         {
           "label": "本期",
-          "date": "2026-12-16",
-          "value": 1252.75,
-          "value_fmt": 1252.75
+          "date": "2026-12-17",
+          "value": 1247.75,
+          "value_fmt": 1247.75
         },
         {
           "label": "約1季前",
-          "date": "2026-09-16",
-          "value": 1320.5,
-          "value_fmt": 1320.5
+          "date": "2026-09-17",
+          "value": 1319.75,
+          "value_fmt": 1319.75
         },
         {
           "label": "約2季前",
-          "date": "2026-06-17",
-          "value": 1132.0,
-          "value_fmt": 1132.0
+          "date": "2026-06-18",
+          "value": 1122.75,
+          "value_fmt": 1122.75
         }
       ],
       "trail_mode": "daily",
       "notes": "",
       "detail": {
-        "score": 59.5,
-        "z_long": 0.947,
-        "z_short": 0.915,
-        "mom_30d_approx": 1.93,
-        "latest": 1252.75,
-        "latest_date": "2026-12-16",
+        "score": 58.8,
+        "z_long": 0.874,
+        "z_short": 0.838,
+        "mom_30d_approx": 1.82,
+        "latest": 1247.75,
+        "latest_date": "2026-12-17",
         "data_completeness": 100.0,
         "orientation": "high_is_tight",
         "trail_mode": "daily",
         "quarter_trail": [
           {
             "label": "本期",
-            "date": "2026-12-16",
-            "value": 1252.75,
-            "value_fmt": 1252.75
+            "date": "2026-12-17",
+            "value": 1247.75,
+            "value_fmt": 1247.75
           },
           {
             "label": "約1季前",
-            "date": "2026-09-16",
-            "value": 1320.5,
-            "value_fmt": 1320.5
+            "date": "2026-09-17",
+            "value": 1319.75,
+            "value_fmt": 1319.75
           },
           {
             "label": "約2季前",
-            "date": "2026-06-17",
-            "value": 1132.0,
-            "value_fmt": 1132.0
+            "date": "2026-06-18",
+            "value": 1122.75,
+            "value_fmt": 1122.75
           }
         ]
       }
@@ -1702,15 +1656,15 @@
       "display_zh": "BDI 乾散貨 ETF (BDRY)",
       "display_en": "BDRY ETF (dry bulk proxy)",
       "source": "yahoo",
-      "score": 63.1,
-      "latest": 14.0,
+      "score": 63.7,
+      "latest": 14.08,
       "latest_date": "2026-12-16",
       "quarter_trail": [
         {
           "label": "本期",
           "date": "2026-12-16",
-          "value": 14.0,
-          "value_fmt": 14.0
+          "value": 14.079999923706055,
+          "value_fmt": 14.08
         },
         {
           "label": "約1季前",
@@ -1728,11 +1682,11 @@
       "trail_mode": "daily",
       "notes": "波羅的海乾散貨的 ETF 近似；領先全球貿易量。",
       "detail": {
-        "score": 63.1,
-        "z_long": 0.919,
-        "z_short": 0.891,
-        "mom_30d_approx": 11.11,
-        "latest": 14.0,
+        "score": 63.7,
+        "z_long": 0.962,
+        "z_short": 0.938,
+        "mom_30d_approx": 11.75,
+        "latest": 14.08,
         "latest_date": "2026-12-16",
         "data_completeness": 100.0,
         "orientation": "high_is_tight",
@@ -1741,8 +1695,8 @@
           {
             "label": "本期",
             "date": "2026-12-16",
-            "value": 14.0,
-            "value_fmt": 14.0
+            "value": 14.079999923706055,
+            "value_fmt": 14.08
           },
           {
             "label": "約1季前",
