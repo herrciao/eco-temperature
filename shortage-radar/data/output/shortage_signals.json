@@ -1,7 +1,7 @@
 {
   "product": "shortage-radar",
   "version": 2,
-  "generated_at": "2026-12-25T11:40:48Z",
+  "generated_at": "2026-12-26T11:08:32Z",
   "trail_legend": "月頻：本期與往回第3、6筆月資料（約各差一季）。週頻(EIA)：往回第0、13、26筆週資料。日頻：最近交易日與約91天、182天前的最近觀測；若來源僅提供短期滑動表（無法滿足182天），「約2季前」改為可取得之最舊觀測（畫面上標*）。",
   "categories": [
     "energy",
@@ -691,14 +691,14 @@
         {
           "label": "約1季前",
           "date": "2026-09-24",
-          "value": 4.036955218223515,
-          "value_fmt": 4.036955
+          "value": 4.036954322210917,
+          "value_fmt": 4.036954
         },
         {
           "label": "約2季前",
           "date": "2026-06-25",
-          "value": 0.2847517923713516,
-          "value_fmt": 0.284752
+          "value": 0.2847512347492698,
+          "value_fmt": 0.284751
         }
       ],
       "trail_mode": "daily",
@@ -723,14 +723,14 @@
           {
             "label": "約1季前",
             "date": "2026-09-24",
-            "value": 4.036955218223515,
-            "value_fmt": 4.036955
+            "value": 4.036954322210917,
+            "value_fmt": 4.036954
           },
           {
             "label": "約2季前",
             "date": "2026-06-25",
-            "value": 0.2847517923713516,
-            "value_fmt": 0.284752
+            "value": 0.2847512347492698,
+            "value_fmt": 0.284751
           }
         ]
       }
@@ -1638,61 +1638,15 @@
       "display_zh": "黃豆期貨",
       "display_en": "Soybean futures",
       "source": "yahoo",
-      "score": 63.4,
-      "latest": 1279.0,
-      "latest_date": "2026-12-24",
-      "quarter_trail": [
-        {
-          "label": "本期",
-          "date": "2026-12-24",
-          "value": 1279.0,
-          "value_fmt": 1279.0
-        },
-        {
-          "label": "約1季前",
-          "date": "2026-09-24",
-          "value": 1317.5,
-          "value_fmt": 1317.5
-        },
-        {
-          "label": "約2季前",
-          "date": "2026-06-25",
-          "value": 1127.5,
-          "value_fmt": 1127.5
-        }
-      ],
-      "trail_mode": "daily",
+      "score": null,
+      "latest": null,
+      "latest_date": null,
+      "quarter_trail": null,
+      "trail_mode": null,
       "notes": "",
       "detail": {
-        "score": 63.4,
-        "z_long": 1.257,
-        "z_short": 1.261,
-        "mom_30d_approx": 3.65,
-        "latest": 1279.0,
-        "latest_date": "2026-12-24",
-        "data_completeness": 100.0,
-        "orientation": "high_is_tight",
-        "trail_mode": "daily",
-        "quarter_trail": [
-          {
-            "label": "本期",
-            "date": "2026-12-24",
-            "value": 1279.0,
-            "value_fmt": 1279.0
-          },
-          {
-            "label": "約1季前",
-            "date": "2026-09-24",
-            "value": 1317.5,
-            "value_fmt": 1317.5
-          },
-          {
-            "label": "約2季前",
-            "date": "2026-06-25",
-            "value": 1127.5,
-            "value_fmt": 1127.5
-          }
-        ]
+        "reason": "fetch_failed_or_empty",
+        "hint": null
       }
     },
     {
@@ -1958,61 +1912,15 @@
       "display_zh": "台灣外銷訂單（經濟部 CSV）",
       "display_en": "Taiwan export orders (MOEA open data, USD millions)",
       "source": "tw_moea_csv",
-      "score": 76.8,
-      "latest": 130976.0,
-      "latest_date": "2026-11-01",
-      "quarter_trail": [
-        {
-          "label": "本期",
-          "date": "2026-11-01",
-          "value": 130976.0,
-          "value_fmt": 130976.0
-        },
-        {
-          "label": "約1季前",
-          "date": "2026-08-01",
-          "value": 102955.0,
-          "value_fmt": 102955.0
-        },
-        {
-          "label": "約2季前",
-          "date": "2026-05-01",
-          "value": 89475.0,
-          "value_fmt": 89475.0
-        }
-      ],
-      "trail_mode": "monthly",
+      "score": null,
+      "latest": null,
+      "latest_date": null,
+      "quarter_trail": null,
+      "trail_mode": null,
       "notes": "https://service.moea.gov.tw/EE520/opendata/b.csv ；百萬美元；免 key。",
       "detail": {
-        "score": 76.8,
-        "z_long": 2.639,
-        "z_short": 1.775,
-        "mom_30d_approx": 27.22,
-        "latest": 130976.0,
-        "latest_date": "2026-11-01",
-        "data_completeness": 100.0,
-        "orientation": "high_is_tight",
-        "trail_mode": "monthly",
-        "quarter_trail": [
-          {
-            "label": "本期",
-            "date": "2026-11-01",
-            "value": 130976.0,
-            "value_fmt": 130976.0
-          },
-          {
-            "label": "約1季前",
-            "date": "2026-08-01",
-            "value": 102955.0,
-            "value_fmt": 102955.0
-          },
-          {
-            "label": "約2季前",
-            "date": "2026-05-01",
-            "value": 89475.0,
-            "value_fmt": 89475.0
-          }
-        ]
+        "reason": "fetch_failed_or_empty",
+        "hint": null
       }
     },
     {
